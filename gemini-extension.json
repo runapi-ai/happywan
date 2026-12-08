@@ -1,0 +1,10 @@
+{
+  "name": "happywan",
+  "version": "0.2.0",
+  "description": "RunAPI HappyWan skill for Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
+  "skills": [
+    {
+      "path": "skills/happywan/SKILL.md"
+    }
+  ]
+}
